@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YTÜ Kütüphane Durumu</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 300px;
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f8fafc;
+      color: #1f2937;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 17px;
+      margin: 0 0 20px;
+    }
+
+    .status {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 20px 0;
+      min-height: 38px;
+      color: #6b7280;
+    }
+
+    .open {
+      color: #15803d;
+    }
+
+    .closed {
+      color: #dc2626;
+    }
+
+    .unknown {
+      color: #6b7280;
+    }
+
+    .last-check {
+      font-size: 12px;
+      color: #64748b;
+      margin-bottom: 18px;
+    }
+
+    button {
+      width: 100%;
+      padding: 11px;
+      border: none;
+      border-radius: 7px;
+      background-color: #2563eb;
+      color: white;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .official-link {
+      display: block;
+      margin-top: 16px;
+      font-size: 13px;
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .official-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>YTÜ Kütüphane Durumu</h1>
+
+    <div id="status" class="status unknown">
+      Bilgi Alınamadı
+    </div>
+
+    <div class="last-check">
+      Son kontrol:
+      <span id="lastChecked">Henüz kontrol edilmedi</span>
+    </div>
+
+    <button id="refreshButton">
+      Yenile
+    </button>
+
+    <a
+      class="official-link"
+      href="https://ktp.yildiz.edu.tr/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Resmî kütüphane sayfasını aç
+    </a>
+
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>

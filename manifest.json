@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "YTÜ Kütüphane Durumu",
+  "version": "1.0.0",
+  "description": "Davutpaşa Merkez Kütüphanesi'nin açık veya kapalı olduğunu gösterir.",
+  "permissions": [],
+  "host_permissions": [
+    "https://ktp.yildiz.edu.tr/*"
+  ],
+  "action": {
+    "default_title": "YTÜ Kütüphane Durumu",
+    "default_popup": "popup.html"
+  }
+}
